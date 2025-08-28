@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Action to open To-do Task list -->
+    <record model="ir.actions.act_window" id="action_todo_task">
+        <field name="name">To-do Task</field>
+        <field name="res_model">todo.task</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <!-- Menu item to open To-do Task list -->
+    <menuitem name="notas_estudiantes" id="notas_estudiantes.menu_root"/>
+    <menuitem id="menu_todo_task" parent="notas_estudiantes.menu_root" name="Todos" sequence="10"
+      action="action_todo_task"/> 
+</odoo>

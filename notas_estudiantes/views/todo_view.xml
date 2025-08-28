@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<form>
+    <header>
+        <button name="do_toggle_done" type="object">
+            sting="togle"
+    </header>
+    <sheet>
+        <!-- Content goes here: -->
+        <group>
+            <field namee="name"/>
+            <field namee="is_done"/>
+            <field namee="active" readonly="1"/>
+        </group>
+    </sheet>
+</form>
